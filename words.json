@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "id": 100,
+      "targetWord": "ASTRONOT",
+      "forbidden1": "Uzay",
+      "forbidden2": "Mekik",
+      "forbidden3": "Ay",
+      "forbidden4": "Gezegen",
+      "forbidden5": "Yıldız",
+      "category": "Genel Kültür"
+    }
+  ]
+}
