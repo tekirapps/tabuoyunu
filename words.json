@@ -2,14 +2,26 @@
   "version": 1,
   "words": [
     {
-      "id": 100,
-      "targetWord": "ASTRONOT",
-      "forbidden1": "Uzay",
-      "forbidden2": "Mekik",
-      "forbidden3": "Ay",
-      "forbidden4": "Gezegen",
-      "forbidden5": "Yıldız",
-      "category": "Genel Kültür"
+      "targetWord": "MESSİ",
+      "forbidden1": "Arjantin",
+      "forbidden2": "Futbol",
+      "forbidden3": "Barcelona",
+      "forbidden4": "Gol",
+      "forbidden5": "Ronaldo",
+      "category": "Futbol",
+      "difficulty": "Zor",
+      "language": "tr"
+    },
+    {
+      "targetWord": "SANSÜR",
+      "forbidden1": "Bip",
+      "forbidden2": "Yasak",
+      "forbidden3": "Küfür",
+      "forbidden4": "Televizyon",
+      "forbidden5": "RTÜK",
+      "category": "18+",
+      "difficulty": "Çok Zor",
+      "language": "tr"
     }
   ]
 }
